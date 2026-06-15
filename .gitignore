@@ -1,0 +1,12 @@
+# Ignore frontend dependencies and caches
+**/node_modules/
+**/.angular/
+
+# Ignore backend build artifacts and IDE meta files
+**/target/
+**/.idea/
+**/.vscode/
+**/*.iml
+
+# CRITICAL: Prevent uploading vendor personal documents
+**/uploads/

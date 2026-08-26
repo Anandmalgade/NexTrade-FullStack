@@ -3,7 +3,6 @@ package com.ecom.vendor.entity;
 import java.time.LocalDateTime;
 import java.util.List;
 import com.ecom.auth.entity.User;
-import com.ecom.product.entity.Product;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 import lombok.AllArgsConstructor;
@@ -53,7 +52,5 @@ public class Vendor {
     @OneToOne(fetch = FetchType.EAGER)
     @JoinColumn(name = "user_id", referencedColumnName = "id")
     private User user;
-    
-    @OneToMany(mappedBy = "vendor", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
-    private List<Product> products; 
+
 }

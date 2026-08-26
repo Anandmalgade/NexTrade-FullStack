@@ -23,8 +23,7 @@ import com.ecom.product.exception.ResourceNotFoundException;
 import com.ecom.product.repository.CategoryRepository;
 import com.ecom.product.repository.ProductRepository;
 import com.ecom.product.service.ProductService;
-import com.ecom.vendor.entity.Vendor;
-import com.ecom.vendor.repository.VendorRepository;
+
 
 import lombok.RequiredArgsConstructor;
 

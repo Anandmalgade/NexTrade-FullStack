@@ -1,6 +1,6 @@
 package com.ecom.product.entity;
 
-import com.ecom.vendor.entity.Vendor;
+
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -37,8 +37,8 @@ public class Product {
     @JoinColumn(name = "category_id")
     private Category category;
 
-    // Relationship 2: Many products belong to one Vendor (Shop owner)
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "vendor_id")
-    private Vendor vendor;
+
+    // Cross-Service Reference: Store raw vendor ID instead of JPA entity reference
+    @Column(name = "vendor_id", nullable = false)
+    private Long vendorId;
 }

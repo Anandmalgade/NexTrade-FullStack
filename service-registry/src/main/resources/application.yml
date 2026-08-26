@@ -1,0 +1,12 @@
+server:
+  port: 8761
+  
+  spring:
+    Application:
+      name: service-registry
+
+      eureka:
+        client:
+          register-with-eureka: false
+          fetch-registry: false
+

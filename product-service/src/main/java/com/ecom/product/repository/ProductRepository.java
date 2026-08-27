@@ -12,6 +12,6 @@ import com.ecom.product.entity.Product;
 public interface ProductRepository extends JpaRepository<Product,Long>{
 
 	List<Product>findByCategoryCategoryId(Long categoryId);
-	List<Product>findByVendorVendorId(Long vendorId);
-	Page<Product>findByVendorIsApprovedTrue(Pageable pageable);
+	List<Product>findByVendorId(Long vendorId);
+
 }

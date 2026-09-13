@@ -2,7 +2,7 @@ package com.ecom.Admin.service.impl;
 
 
 import com.ecom.Admin.service.AdminService;
-import com.ecom.product.exception.ResourceNotFoundException;
+
 import com.ecom.vendor.entity.Vendor;
 import com.ecom.vendor.repository.VendorRepository;
 import lombok.RequiredArgsConstructor;

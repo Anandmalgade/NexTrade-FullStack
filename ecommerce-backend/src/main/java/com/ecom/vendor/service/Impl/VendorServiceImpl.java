@@ -9,6 +9,8 @@ import java.util.List;
 import java.util.UUID;
 import java.util.stream.Collectors;
 
+import com.ecom.exception.APIException;
+import com.ecom.exception.ResourceNotFoundException;
 import org.modelmapper.ModelMapper;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
@@ -17,8 +19,7 @@ import org.springframework.web.multipart.MultipartFile;
 import com.ecom.auth.entity.Role;
 import com.ecom.auth.entity.User;
 import com.ecom.auth.repository.UserRepository;
-import com.ecom.product.exception.APIException;
-import com.ecom.product.exception.ResourceNotFoundException;
+
 import com.ecom.vendor.DTO.VendorDto;
 import com.ecom.vendor.entity.Vendor;
 import com.ecom.vendor.repository.VendorRepository;

@@ -13,8 +13,7 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 import com.ecom.auth.dto.AuthResponseDTO;
 import com.ecom.auth.exception.AuthException;
-import com.ecom.product.exception.APIException;
-import com.ecom.product.exception.ResourceNotFoundException;
+
 
 @RestControllerAdvice
 public class GlobalExceptionHandler {

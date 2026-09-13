@@ -1,4 +1,4 @@
-package com.ecom.product.exception;
+package com.ecom.exception;
 
 import lombok.Getter;
 import lombok.Setter;

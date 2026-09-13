@@ -1,4 +1,4 @@
-package com.ecom.product.exception;
+package com.ecom.exception;
 
 public class APIException extends RuntimeException {
 

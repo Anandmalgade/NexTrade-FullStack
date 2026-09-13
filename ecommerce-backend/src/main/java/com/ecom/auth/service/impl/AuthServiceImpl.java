@@ -12,8 +12,7 @@ import com.ecom.auth.security.JwtUtils;
 import com.ecom.auth.service.AuthService;
 import com.ecom.auth.service.EmailService;
 import com.ecom.auth.service.otpService;
-import com.ecom.product.exception.APIException;
-import com.ecom.product.exception.ResourceNotFoundException;
+
 import com.ecom.vendor.entity.Vendor;
 import com.ecom.vendor.repository.VendorRepository;
 import lombok.RequiredArgsConstructor;
